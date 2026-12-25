@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>🇧🇷🇨🇴 ברזיל וקולומביה – קרנבל 2027 | 2.2–6.3 | המפה המלאה</name>
+    <name>🇧🇷🇨🇴 ברזיל וקולומביה – קרנבל 2027 | 2.2–7.3 | המפה המלאה</name>
     <Style id="attraction">
       <IconStyle><Icon><href>http://maps.google.com/mapfiles/ms/icons/green-dot.png</href></Icon></IconStyle>
     </Style>
@@ -546,7 +546,7 @@
       </Placemark>
     </Folder>
     <Folder>
-      <name>🐠 9. האי סאן אנדרס | ימים 31–33 · ה׳–ש׳ 4–6.3.2027</name>
+      <name>🐠 9. האי סאן אנדרס | ימים 31–34 · ה׳–א׳ 4–7.3.2027</name>
       <Placemark>
         <name>✈️ שדה תעופה סאן אנדרס (ADZ)</name>
         <description><![CDATA[✈️ <b>תחבורה / מעבר</b><br/>נחיתה באי – 5 דק׳ מהמרכז.<br/><a href="https://www.google.com/maps/search/?api=1&query=Gustavo%20Rojas%20Pinilla%20International%20Airport%2C%20San%20Andr%C3%A9s">פתיחה ב-Google Maps</a>]]></description>
